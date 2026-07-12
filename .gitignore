@@ -9,3 +9,6 @@ vendor/
 
 # Mac standard file
 .DS_Store
+
+# For local development
+.prettierignore
