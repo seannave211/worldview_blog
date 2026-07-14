@@ -1,0 +1,16 @@
+---
+layout: default
+---
+
+<article class="post-content">
+    <div class="post-info">
+        <p>Publish: {{ page.date | date: "%Y-%m-%d" }}</p>
+        {% if page.tags %}
+        <p>
+            Tags: {% for tag in page.tags %} #{{ tag }}{% unless forloop.last %}
+            &middot; {% endunless %} {% endfor %}
+        </p>
+        {% endif %}
+    </div>
+    {{ content }}
+</article>
