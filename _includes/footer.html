@@ -1,0 +1,11 @@
+<footer>
+    <div class="footer-title">
+        {{ site.title | escape }}
+    </div>
+    <div class="footer-content">
+        {%- if site.description -%}
+        <p>{{site.description}}</p>
+        {%- endif -%}
+        {%- include socials.html -%}
+    </div>
+</footer>

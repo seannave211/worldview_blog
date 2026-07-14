@@ -1,0 +1,15 @@
+<ul class="social-media-list">
+    {%- if site.main_web -%}
+        <li>{%- include icon-website.html site=site.main_web -%}</li>
+    {%- endif -%}
+    {%- if site.github_username -%}
+        <li>{%- include icon-github.html username=site.github_username -%}</li>
+    {%- endif -%}
+    {%- if site.email -%}
+        <li>{%- include icon-mail.html email=site.email -%}</li>
+    {%- endif -%}
+    {%- if site.linkedin -%}
+        <li>{%- include icon-linkedin.html username=site.linkedin -%}</li>
+    {%- endif -%}
+</ul>
+
