@@ -6,6 +6,9 @@ _site/
 .bundle/
 vendor/
 
+# Ignore artifacts
+Gemfile.lock
+
 
 # Mac standard file
 .DS_Store
